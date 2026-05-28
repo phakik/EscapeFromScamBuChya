@@ -1,0 +1,28 @@
+#
+# Sprite sheet data for Unity.
+#
+# To import these sprites into your Unity project, download "TexturePackerImporter":
+# https://www.codeandweb.com/texturepacker/unity
+#
+# $TexturePacker:SmartUpdate:73ca9f396cb1ae1ec0e8fda8ffb6acbb:814025ca124500a26d90aaf14f8b5175:de1081802ed167cb618507790ada6bd2$
+#
+:format=40300
+:texture=eclectric.png
+:size=1024x1024
+:pivotpoints=enabled
+:borders=disabled
+:alphahandling=ClearTransparentPixels
+
+FootageCrate-Lightning_Arc_Ground_Away_1-00001;0;1021;3;3; 80;-44; 0;0;0;0
+FootageCrate-Lightning_Arc_Ground_Away_1-00002;3;807;369;217; 0.3794037940379404;0.4470046082949308; 0;0;0;0
+FootageCrate-Lightning_Arc_Ground_Away_1-00003;372;797;386;227; 0.37823834196891193;0.43171806167400884; 0;0;0;0
+FootageCrate-Lightning_Arc_Ground_Away_1-00004;0;571;379;226; 0.39313984168865435;0.4424778761061947; 0;0;0;0
+FootageCrate-Lightning_Arc_Ground_Away_1-00005;379;571;374;226; 0.393048128342246;0.4424778761061947; 0;0;0;0
+FootageCrate-Lightning_Arc_Ground_Away_1-00006;0;353;379;218; 0.37994722955145116;0.4311926605504587; 0;0;0;0
+FootageCrate-Lightning_Arc_Ground_Away_1-00007;379;358;374;213; 0.37967914438502676;0.44131455399061037; 0;0;0;0
+FootageCrate-Lightning_Arc_Ground_Away_1-00008;0;144;375;209; 0.37333333333333335;0.4401913875598086; 0;0;0;0
+FootageCrate-Lightning_Arc_Ground_Away_1-00009;375;155;364;198; 0.37362637362637363;0.4494949494949495; 0;0;0;0
+FootageCrate-Lightning_Arc_Ground_Away_1-00010;739;243;165;110; 0.5757575757575758;0.5909090909090908; 0;0;0;0
+FootageCrate-Lightning_Arc_Ground_Away_1-00011;0;54;137;90; 0.6058394160583942;0.6333333333333333; 0;0;0;0
+FootageCrate-Lightning_Arc_Ground_Away_1-00012;137;18;224;126; 0.4375;0.5634920634920635; 0;0;0;0
+FootageCrate-Lightning_Arc_Ground_Away_1-00013;361;61;130;83; 0.4076923076923077;0.6626506024096386; 0;0;0;0

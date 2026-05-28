@@ -1,0 +1,646 @@
+fileFormatVersion: 2
+guid: e50065473228c2240b276c5fa42e4b76
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00001
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1585
+        width: 850
+        height: 87
+      alignment: 9
+      pivot: {x: 0.43411765, y: 0.45402297}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce27c09d8c4441d4887266e75423e9c0
+      internalID: -266406279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00002
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1465
+        width: 816
+        height: 120
+      alignment: 9
+      pivot: {x: 0.4117647, y: 0.55}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd079165411da29438afedc20dccce03
+      internalID: -1365717016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00003
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 0
+        width: 836
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4258373, y: 0.54761904}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed1ed9e155481174fa2ac5687f0cf644
+      internalID: -1464355313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00004
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 1363
+        width: 833
+        height: 102
+      alignment: 9
+      pivot: {x: 0.4237695, y: 0.5392157}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2abfdf7a8983a640998792ed3497ed3
+      internalID: 915754812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00005
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1044
+        width: 825
+        height: 100
+      alignment: 9
+      pivot: {x: 0.4181818, y: 0.62}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f74ebe8c8d0c8784c9a3fb4d5c8cc61f
+      internalID: -600717358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 84
+        width: 810
+        height: 106
+      alignment: 9
+      pivot: {x: 0.4074074, y: 0.6698113}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aca9e46a7d008f43901927fe75d56b5
+      internalID: 9909491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00007
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 166
+        width: 828
+        height: 82
+      alignment: 9
+      pivot: {x: 0.42028984, y: 0.6097561}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f91bcf1ac3a18c4698dd0cdd5c85cde
+      internalID: -1366031746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1176
+        width: 839
+        height: 122
+      alignment: 9
+      pivot: {x: 0.42789036, y: 0.48360655}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90cb5a9f32678134e9bf9e46e862286c
+      internalID: -1369648434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00009
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 84
+        width: 831
+        height: 82
+      alignment: 9
+      pivot: {x: 0.42238268, y: 0.6219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bedd15fe38e61e34093a6caff3936985
+      internalID: 2012578627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 973
+        width: 818
+        height: 103
+      alignment: 9
+      pivot: {x: 0.41320294, y: 0.49514562}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 153828b49ab9623409c0eb71d0c47712
+      internalID: 693493673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1393
+        width: 832
+        height: 132
+      alignment: 9
+      pivot: {x: 0.42307693, y: 0.5530303}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 932bf6128b36e0947a573c18cb0229b9
+      internalID: -290526150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 836
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4258373, y: 0.64285713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57b94aa7fb55ca648bd0374df41bc35e
+      internalID: 857111865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00013
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 1672
+        width: 830
+        height: 109
+      alignment: 9
+      pivot: {x: 0.42168674, y: 0.72477067}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40d25f34dafb6f24f83ad440c6c04925
+      internalID: -1086565586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1298
+        width: 867
+        height: 95
+      alignment: 9
+      pivot: {x: 0.4463668, y: 0.6315789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e250d54fef7688543a0f7df38fc51466
+      internalID: 2109731159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00015
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1144
+        width: 831
+        height: 99
+      alignment: 9
+      pivot: {x: 0.42238268, y: 0.5252525}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9263901b83068564694b481472636e05
+      internalID: 443244788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00016
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 1930
+        width: 868
+        height: 118
+      alignment: 9
+      pivot: {x: 0.44700462, y: 0.5254237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4762ea54f0d22b24ea1f7de5f23b30cc
+      internalID: 1136223074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00017
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1631
+        width: 844
+        height: 133
+      alignment: 9
+      pivot: {x: 0.43127963, y: 0.49624062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75d5ceaed64d1274ab5d49560f69f57b
+      internalID: -566610924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00018
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 1243
+        width: 812
+        height: 120
+      alignment: 9
+      pivot: {x: 0.408867, y: 0.60833335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 887f7612b9141e7438354064cbaa5033
+      internalID: -1739220104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00019
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 1781
+        width: 836
+        height: 149
+      alignment: 9
+      pivot: {x: 0.4258373, y: 0.40939596}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fe1dd17d4f1b134fa0678f79fa7b1de
+      internalID: 2038814239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1764
+        width: 867
+        height: 284
+      alignment: 9
+      pivot: {x: 0.4463668, y: 0.22887324}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d3081686ac868e4a88b8c3b9698e79e
+      internalID: -1835726462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1525
+        width: 860
+        height: 106
+      alignment: 9
+      pivot: {x: 0.44186047, y: 0.7264151}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b9017d9ef9d27544b6054108ce4aaaf
+      internalID: -725080155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1076
+        width: 852
+        height: 100
+      alignment: 9
+      pivot: {x: 0.43661973, y: 0.62}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 151b8e623290a7b42bfdd5881e47e22c
+      internalID: -1610175003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Laser_Pointer_Beam_7-00023
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 248
+        width: 812
+        height: 78
+      alignment: 9
+      pivot: {x: 0.408867, y: 0.525641}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6668f0833f1314418f34be75a843721
+      internalID: 1447721161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f1eaf2fd7f91bb64a93f87c5b985c76b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FootageCrate-Laser_Pointer_Beam_7-00001: -266406279
+      FootageCrate-Laser_Pointer_Beam_7-00002: -1365717016
+      FootageCrate-Laser_Pointer_Beam_7-00003: -1464355313
+      FootageCrate-Laser_Pointer_Beam_7-00004: 915754812
+      FootageCrate-Laser_Pointer_Beam_7-00005: -600717358
+      FootageCrate-Laser_Pointer_Beam_7-00006: 9909491
+      FootageCrate-Laser_Pointer_Beam_7-00007: -1366031746
+      FootageCrate-Laser_Pointer_Beam_7-00008: -1369648434
+      FootageCrate-Laser_Pointer_Beam_7-00009: 2012578627
+      FootageCrate-Laser_Pointer_Beam_7-00010: 693493673
+      FootageCrate-Laser_Pointer_Beam_7-00011: -290526150
+      FootageCrate-Laser_Pointer_Beam_7-00012: 857111865
+      FootageCrate-Laser_Pointer_Beam_7-00013: -1086565586
+      FootageCrate-Laser_Pointer_Beam_7-00014: 2109731159
+      FootageCrate-Laser_Pointer_Beam_7-00015: 443244788
+      FootageCrate-Laser_Pointer_Beam_7-00016: 1136223074
+      FootageCrate-Laser_Pointer_Beam_7-00017: -566610924
+      FootageCrate-Laser_Pointer_Beam_7-00018: -1739220104
+      FootageCrate-Laser_Pointer_Beam_7-00019: 2038814239
+      FootageCrate-Laser_Pointer_Beam_7-00020: -1835726462
+      FootageCrate-Laser_Pointer_Beam_7-00021: -725080155
+      FootageCrate-Laser_Pointer_Beam_7-00022: -1610175003
+      FootageCrate-Laser_Pointer_Beam_7-00023: 1447721161
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

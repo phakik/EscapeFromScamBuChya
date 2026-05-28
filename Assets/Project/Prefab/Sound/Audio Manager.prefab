@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5628574552531971433
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8594027715361531459}
+  - component: {fileID: 2377532168319746682}
+  m_Layer: 0
+  m_Name: Audio Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8594027715361531459
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5628574552531971433}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 45.45675, y: 14.2425, z: 13.97643}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2377532168319746682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5628574552531971433}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1765164dc1775b143a7965409d5764b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundManager
+  audioClips:
+  - {fileID: 8300000, guid: 7965aa6c3ce143c458d9710a1f9c8e28, type: 3}
+  - {fileID: 8300000, guid: d6b940038a27ea845bb73f9ebf09c012, type: 3}
+  - {fileID: 8300000, guid: 1df8ae2f2df250946b3396e7815236e7, type: 3}
+  - {fileID: 8300000, guid: 587707f52ceec2e4ca629ab08d53afa1, type: 3}
+  - {fileID: 8300000, guid: 74aa6ee3287716149be0c62d2a73c23c, type: 3}
+  - {fileID: 8300000, guid: 04ceb70e8525bdb4a8db36aad71f04e1, type: 3}
+  - {fileID: 8300000, guid: 5f8138fcfd0091844bdc4b6d7fd29898, type: 3}
+  - {fileID: 8300000, guid: 56e6f976f46f14f4c8600b3bd97ce34b, type: 3}
+  - {fileID: 8300000, guid: 5ca11bc4d23a10242b1d86def29e6c3c, type: 3}
+  - {fileID: 8300000, guid: 338d60b6842610c4d9f603a75e9dc5f0, type: 3}
+  - {fileID: 8300000, guid: 35d820af1342e344db1a03709f9092df, type: 3}
+  - {fileID: 8300000, guid: 0d5fc16c3201a894f98f8a5031ff6d44, type: 3}
+  - {fileID: 8300000, guid: 6666ebf8a2e5bfa428f2f1a93caeea05, type: 3}
+  - {fileID: 8300000, guid: 8dde14151f0cb0a4d9a42fb84e34321c, type: 3}
+  audioPrefab: {fileID: 5339085572208805390, guid: 7e6351f141b4eab428ec9ea68b2c88c9, type: 3}
+  initialPoolSize: 10
+  sfxVolume: 1
+  isMuted: 0

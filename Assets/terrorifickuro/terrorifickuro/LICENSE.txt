@@ -1,0 +1,18 @@
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+
+PREÁMBULO
+La Licencia de Fuente Abierta SIL (OFL, por sus siglas en inglés) se aplica a la fuente **Terrorifickuro-Regular** creada por **Kuro**.
+
+Esta licencia permite el uso, estudio, modificación y redistribución de la fuente, tanto en su forma original como modificada. La fuente puede ser utilizada en documentos, aplicaciones, videojuegos y productos comerciales, siempre que no se venda por separado como un archivo de fuente sin modificaciones.
+
+CONDICIONES
+1. Puedes usar esta fuente en proyectos personales y comerciales.
+2. Puedes modificar la fuente para uso personal o de tus clientes.
+3. No puedes revender la fuente como está (sin cambios), ni incluirla en paquetes de fuentes pagados sin permiso.
+4. Si distribuyes una versión modificada, debes cambiar el nombre de la fuente para evitar confusión con la original.
+
+**Kuro** se reserva los derechos morales de autoría.
+
+---
+
+Terrorifickuro-Regular © Kuro 2025

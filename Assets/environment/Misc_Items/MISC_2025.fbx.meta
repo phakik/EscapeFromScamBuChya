@@ -1,0 +1,595 @@
+fileFormatVersion: 2
+guid: 95cbe69a26f2424418c7579582b19451
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Amplifier_Variant_1
+    second: {fileID: 2100000, guid: 9f86237912933d141a27b9b9cd04ae88, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Amplifier_Variant_2
+    second: {fileID: 2100000, guid: a364081a9875ce941b26d04a2b5027b9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bandage_Variant_1
+    second: {fileID: 2100000, guid: 10ccff5182614154bb430dbaac20905d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bandage_Variant_2
+    second: {fileID: 2100000, guid: 3dd7416609899164eb5fc95001550fe0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Battery_Material
+    second: {fileID: 2100000, guid: 2ef74c3bf70294a4994d4de570672c8c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Battery_Material_2
+    second: {fileID: 2100000, guid: 153f617e2b21f514f97b6bc67686219d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Battery_Material_3
+    second: {fileID: 2100000, guid: 7609a6de01cf51145b1f089d48b199ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Blunt
+    second: {fileID: 2100000, guid: 30fe8934756afac43b7f3ee43968447c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bottle_Variant_1
+    second: {fileID: 2100000, guid: 692ac14a0f2c41a48a298801536404a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bottle_Variant_2
+    second: {fileID: 2100000, guid: 26f9233583d426d4f9d5b75ab1146072, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bottle_Variant_3
+    second: {fileID: 2100000, guid: d6cfcd2f5065d174c903d3a0a15ca72b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Brick
+    second: {fileID: 2100000, guid: 923506169d536264b918442ead743eb2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Burger_Material
+    second: {fileID: 2100000, guid: 7bf2b9a26fb24884881daef7e0811d2c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CD
+    second: {fileID: 2100000, guid: b7aa51189dc51b941bf8ae91ffb3a1e9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Camera_Film
+    second: {fileID: 2100000, guid: 612bb9fec0ce03f4db462c309fb8391a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Camera_Flash
+    second: {fileID: 2100000, guid: bb5c099a7769b5841a58abc35f737a22, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Camera_Lens
+    second: {fileID: 2100000, guid: dcef1b051a0c2d64eb96c5bdb0191773, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Camera_Variant_1
+    second: {fileID: 2100000, guid: 957f5cee0504ca6408c540752e29e912, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Camera_Variant_2
+    second: {fileID: 2100000, guid: b7857c75a164d54498db7024ecd3749c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Case_Material
+    second: {fileID: 2100000, guid: a1d21b9dcd25e3640b8afcc5091b39c8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cigarette_Pack_Variant_1
+    second: {fileID: 2100000, guid: f5f481605d93b814fbf591ae35434cdd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cigarette_Pack_Variant_2
+    second: {fileID: 2100000, guid: 3e78db45606bdd24cbd470f69db71100, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Credit-Card
+    second: {fileID: 2100000, guid: 76a6eae31cd39014aa558072c32326d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Crowbar
+    second: {fileID: 2100000, guid: 2f017df23f5463c44ba260ae5eefe948, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: D20
+    second: {fileID: 2100000, guid: 537ea3df09e8cc04991866e8e8c7409f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Dice
+    second: {fileID: 2100000, guid: 800b4e78aab345b4a97240c139256809, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Donut_Variant_1
+    second: {fileID: 2100000, guid: 61245c3beca07214d94949799e2d21b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Donut_Variant_2
+    second: {fileID: 2100000, guid: d16e90f098c12b34cbbd0d120b0b5046, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Drill_Material
+    second: {fileID: 2100000, guid: b0f76e5eb313e5d4eb96f8c91a27ccab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Egg
+    second: {fileID: 2100000, guid: c6224c54befb59c49bc7d3ba8bec7a4f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Egg_Cooked
+    second: {fileID: 2100000, guid: d8ad307e028785e429559dcd02ad7acd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Extinguisher
+    second: {fileID: 2100000, guid: e6b1503698a0c2e469f1f4a60ab6476f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Food_Aluminium_Variant_2
+    second: {fileID: 2100000, guid: 657c179025575b849a924f17d76be70d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Food_Aluminium_Variant_3
+    second: {fileID: 2100000, guid: 087cf73015967804286a523ddb68e884, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Food_Aluminium_Variant_3.001
+    second: {fileID: 2100000, guid: 65fe171b2d8b56e478054871fccaeedf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Food_Tin_Variant_1
+    second: {fileID: 2100000, guid: f112526f839e19647a82ad635676b696, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Food_Tin_Variant_2
+    second: {fileID: 2100000, guid: 26e77e2be93ba9345bd7fbeab9367f5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Gas_Stove
+    second: {fileID: 2100000, guid: 41252b383f5cab04595d291a8dce2786, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Gas_V1
+    second: {fileID: 2100000, guid: c0d07fa67e54d8a4283fd6949d95f16b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Gas_V2
+    second: {fileID: 2100000, guid: 3f6028572021e9141b164694f77b834e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Gas_V3
+    second: {fileID: 2100000, guid: 9381bb9991942f24d9da95c25d6fcce4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Guitar_Variant_1
+    second: {fileID: 2100000, guid: 1e705bd962854104381cebca320958e9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Guitar_Variant_2
+    second: {fileID: 2100000, guid: 81301bb60e29bb64fadc9d041fbfcb2e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Guitar_Variant_3
+    second: {fileID: 2100000, guid: d0152f082a1483b41b50209ccab69fec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Guitar_Variant_4
+    second: {fileID: 2100000, guid: ed261584c7c0b1343898282ecadea3a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Harddrive
+    second: {fileID: 2100000, guid: 7f4df1b5dadc34643a6a65330eb6daf6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hotdog_Variant_1
+    second: {fileID: 2100000, guid: 5a14612ab3b66b04ba3f16c865af8abd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hotdog_Variant_2
+    second: {fileID: 2100000, guid: 61ec8a92a447f4e47849aeef5ed006ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Icepick
+    second: {fileID: 2100000, guid: 68b701b9c65cf44469a5faaaf0222be0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Key_1_Material
+    second: {fileID: 2100000, guid: 3564abe718864b646b1877499836a967, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Key_2_Material
+    second: {fileID: 2100000, guid: 886234f99db634f479d58661d2605544, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Key_3_Material
+    second: {fileID: 2100000, guid: 6a130d279dc2fb945b42ecbeab3b2da1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lasagna
+    second: {fileID: 2100000, guid: ca2f9cebfe6a72145b22b617a484d8b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lasagna_Tray
+    second: {fileID: 2100000, guid: ae54c54ca96d0ab40b5c3860a0419a59, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lock_1_Material
+    second: {fileID: 2100000, guid: 1d5201f8c33cd7e4ab988bed14ef4038, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lock_2_Material
+    second: {fileID: 2100000, guid: a76bca0f604ada348979bb6c1354d4d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Medkit
+    second: {fileID: 2100000, guid: bb2ed72cfd1101047aad06b93ba0a73a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Meds
+    second: {fileID: 2100000, guid: c8238a1a9fd76b248a041c6324dde18b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Money_Case_Material
+    second: {fileID: 2100000, guid: daf4e79b93cafd249bae79b4d06c796c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Money_Material
+    second: {fileID: 2100000, guid: 9cbb9b9687934d744b28fa8ff856bbc6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Nail
+    second: {fileID: 2100000, guid: 2140fa83545d81447b9e5a741b23a86b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PS1
+    second: {fileID: 2100000, guid: dbb24074a1c33664686f9182e25d0216, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pan
+    second: {fileID: 2100000, guid: b9a7963e351ee9f43b805ccb390e1134, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pen
+    second: {fileID: 2100000, guid: 10014a2a859d6dd469da36a10e38f264, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Phone_1_Variant_2
+    second: {fileID: 2100000, guid: f6dbf5647daeb6142aa5fcab53720103, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Phone_1_Variant_2.001
+    second: {fileID: 2100000, guid: cd8bbe0dc85e9bf4eb684de7d19ea0c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Phone_2_Material
+    second: {fileID: 2100000, guid: 808a0f6f7a294e64cbc38992409ce0f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pickaxe_Material
+    second: {fileID: 2100000, guid: 3b9a15999396edd458776143e0aacfaa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pill
+    second: {fileID: 2100000, guid: 108d654094c6778479899eec910467bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PizzaBox
+    second: {fileID: 2100000, guid: 26c660903894320418f7cab5c423ebff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pizza_Material
+    second: {fileID: 2100000, guid: 42b6438ce53b1344380f344705e822a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pizza_Slice_Material
+    second: {fileID: 2100000, guid: 34c0d3966c2afcd4a9cffe03b7577a6d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Plier_Material
+    second: {fileID: 2100000, guid: 3f5762e1bf3ccb943a225f543a085449, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Polaroid_Material
+    second: {fileID: 2100000, guid: e73c0af67e6436141a0362c8e7545ce8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Poster_Missing_Variant_1
+    second: {fileID: 2100000, guid: 611c330816d2d624682fda55eb7159db, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Poster_Missing_Variant_2
+    second: {fileID: 2100000, guid: 03a6d44482c550146ac94667ad4c6235, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Poster_Missing_Variant_3
+    second: {fileID: 2100000, guid: 0b965e2efa9edb64f80aa1f825b54dce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pot
+    second: {fileID: 2100000, guid: e1ea8f452b2de4245a6638d69cfd7689, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Radio_Material
+    second: {fileID: 2100000, guid: a2a2aad5d84dfa741b567b11c40a216d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Radio_Material.001
+    second: {fileID: 2100000, guid: 3457f877e3df8e840bce3c30a2547f6c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Saw_Material
+    second: {fileID: 2100000, guid: d684af828fce3d743b3970776358e3aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Screwdriver_Material
+    second: {fileID: 2100000, guid: 91077f9c2c5136b4681896d076b296cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shovel_1_Material
+    second: {fileID: 2100000, guid: 8e93a326d15266447aea937822c001b7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shovel_2_Material
+    second: {fileID: 2100000, guid: 538717c07dc010f4491704417aaac426, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Sledgehammer
+    second: {fileID: 2100000, guid: 11f96d41238612e449d68a15e8002126, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Toilet_Paper_Material
+    second: {fileID: 2100000, guid: d69d3b72eee17764b89cc278d92fac0b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Toolbox_Material
+    second: {fileID: 2100000, guid: 320954996896f7d4fb7c7493da3d4f50, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Torch_1
+    second: {fileID: 2100000, guid: b071b7e030d0d4e459e29f7cf961fcf9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Torch_2_Material
+    second: {fileID: 2100000, guid: c9340b4943d48264d8bdb502cae9efd1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Torch_3_Material
+    second: {fileID: 2100000, guid: 078f249428715fe4d91d655abae884f2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Torch_4_Material
+    second: {fileID: 2100000, guid: 5c9cdfefa48c3fd419a98f6a907096df, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Vape
+    second: {fileID: 2100000, guid: f717caab94000ea48bd382b423b61d4b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Weed
+    second: {fileID: 2100000, guid: ca5db7f145f24984ab9b06c27fae3f1b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Weed_Leaf
+    second: {fileID: 2100000, guid: 26c40d3f49ef5b749a20348343341fd4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wrench_Variant_1
+    second: {fileID: 2100000, guid: 356fc740d7eed55439bd30a99a9bdde8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wrench_Variant_2
+    second: {fileID: 2100000, guid: 022a4f96a3556ff409434bed2ba5d0c9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Zippo
+    second: {fileID: 2100000, guid: 51fe6392ecb58bd4594ee2084eef0a4c, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 2
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

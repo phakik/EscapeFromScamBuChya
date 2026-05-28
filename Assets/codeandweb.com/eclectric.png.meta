@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: 6258bd399a75c614897f4ba57bf4991d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FootageCrate-Lightning_Arc_Ground_Away_1-00001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1021
+        width: 3
+        height: 3
+      alignment: 9
+      pivot: {x: 80, y: -44}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7706834d59a40cb47abf33498f5a4a8a
+      internalID: 854319061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Lightning_Arc_Ground_Away_1-00002
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 807
+        width: 369
+        height: 217
+      alignment: 9
+      pivot: {x: 0.3794038, y: 0.44700462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a802912e36a5059439ef854a81153e2b
+      internalID: -555510530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Lightning_Arc_Ground_Away_1-00003
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 797
+        width: 386
+        height: 227
+      alignment: 9
+      pivot: {x: 0.37823835, y: 0.43171805}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75d3ab51279546a4083efab9bbce110e
+      internalID: -1703410374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Lightning_Arc_Ground_Away_1-00004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 571
+        width: 379
+        height: 226
+      alignment: 9
+      pivot: {x: 0.39313984, y: 0.44247788}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96dc7f0b733f53b46b774715971b4fd0
+      internalID: 44922917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Lightning_Arc_Ground_Away_1-00005
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 571
+        width: 374
+        height: 226
+      alignment: 9
+      pivot: {x: 0.39304814, y: 0.44247788}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a57a6f374e3a3c44b77e831ba4e6db3
+      internalID: 1922780038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Lightning_Arc_Ground_Away_1-00006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 353
+        width: 379
+        height: 218
+      alignment: 9
+      pivot: {x: 0.37994722, y: 0.43119267}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 403039959fcd18b46b92a08c8472ea9a
+      internalID: -303600357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Lightning_Arc_Ground_Away_1-00007
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 358
+        width: 374
+        height: 213
+      alignment: 9
+      pivot: {x: 0.37967914, y: 0.44131455}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92f5ec4ecb0c67b409743067f98e1a68
+      internalID: -2094680738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Lightning_Arc_Ground_Away_1-00008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 375
+        height: 209
+      alignment: 9
+      pivot: {x: 0.37333333, y: 0.4401914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47f2e78fb9842ce47b47d28a42e2b217
+      internalID: 57532752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Lightning_Arc_Ground_Away_1-00009
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 155
+        width: 364
+        height: 198
+      alignment: 9
+      pivot: {x: 0.37362638, y: 0.44949496}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dddfab4d9d7094e48937553ad05c0fcc
+      internalID: 198055957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Lightning_Arc_Ground_Away_1-00010
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 243
+        width: 165
+        height: 110
+      alignment: 9
+      pivot: {x: 0.57575756, y: 0.59090906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b3fa9cfa4800b249864d190e7e0021e
+      internalID: -1946190389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Lightning_Arc_Ground_Away_1-00011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 54
+        width: 137
+        height: 90
+      alignment: 9
+      pivot: {x: 0.60583943, y: 0.6333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df759e6d4c3dbb4b86d28198356f78a
+      internalID: -78574849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Lightning_Arc_Ground_Away_1-00012
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 18
+        width: 224
+        height: 126
+      alignment: 9
+      pivot: {x: 0.4375, y: 0.56349206}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c78262d980c5d34eaea16ed08526617
+      internalID: -356010566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FootageCrate-Lightning_Arc_Ground_Away_1-00013
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 61
+        width: 130
+        height: 83
+      alignment: 9
+      pivot: {x: 0.4076923, y: 0.6626506}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b341a033d5710f04d8d9eefeba6c6470
+      internalID: 1117381856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1c17cf1cf6aebf843b074f38219ec4a2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FootageCrate-Lightning_Arc_Ground_Away_1-00001: 854319061
+      FootageCrate-Lightning_Arc_Ground_Away_1-00002: -555510530
+      FootageCrate-Lightning_Arc_Ground_Away_1-00003: -1703410374
+      FootageCrate-Lightning_Arc_Ground_Away_1-00004: 44922917
+      FootageCrate-Lightning_Arc_Ground_Away_1-00005: 1922780038
+      FootageCrate-Lightning_Arc_Ground_Away_1-00006: -303600357
+      FootageCrate-Lightning_Arc_Ground_Away_1-00007: -2094680738
+      FootageCrate-Lightning_Arc_Ground_Away_1-00008: 57532752
+      FootageCrate-Lightning_Arc_Ground_Away_1-00009: 198055957
+      FootageCrate-Lightning_Arc_Ground_Away_1-00010: -1946190389
+      FootageCrate-Lightning_Arc_Ground_Away_1-00011: -78574849
+      FootageCrate-Lightning_Arc_Ground_Away_1-00012: -356010566
+      FootageCrate-Lightning_Arc_Ground_Away_1-00013: 1117381856
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
